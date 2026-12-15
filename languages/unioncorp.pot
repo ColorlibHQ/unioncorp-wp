@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Unioncorp 1.1.3\n"
+"Project-Id-Version: Unioncorp 1.2.0\n"
 "Report-Msgid-Bugs-To: https://colorlibsupport.com/\n"
 "Last-Translator: Colorlib <hello@colorlib.com>\n"
 "Language-Team: Colorlib <hello@colorlib.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-17T10:32:05+00:00\n"
+"POT-Creation-Date: 2026-12-15T12:10:35+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: unioncorp\n"
@@ -103,41 +103,46 @@ msgstr ""
 msgid "How can we help?"
 msgstr ""
 
-#: inc/enquiry.php:162
+#: inc/enquiry.php:126
+msgid "General enquiry"
+msgstr ""
+
+#: inc/enquiry.php:169
 msgid "Request a consultation"
 msgstr ""
 
-#: inc/enquiry.php:189
+#: inc/enquiry.php:196
 msgid "Leave this field empty"
 msgstr ""
 
-#: inc/enquiry.php:232
+#: inc/enquiry.php:239
 msgid "Thank you — your enquiry is with us. We will reply by email shortly."
 msgstr ""
 
-#: inc/enquiry.php:233
+#: inc/enquiry.php:240
 msgid "Please check the form: every field marked * needs an answer."
 msgstr ""
 
-#: inc/enquiry.php:234
+#: inc/enquiry.php:241
 msgid "That email address does not look right."
 msgstr ""
 
-#: inc/enquiry.php:235
+#: inc/enquiry.php:242
 msgid "Sorry, the enquiry could not be sent. Please email or call us instead."
 msgstr ""
 
-#: inc/enquiry.php:236
+#: inc/enquiry.php:243
 msgid "That form had been open a while and expired. Please send it again."
 msgstr ""
 
 #. translators: %s: site name.
-#: inc/enquiry.php:352
+#: inc/enquiry.php:364
 #, php-format
 msgid "[%s] Website enquiry"
 msgstr ""
 
 #: inc/front-page-setup.php:33
+#: inc/starter-screen.php:215
 msgid "Home"
 msgstr ""
 
@@ -146,6 +151,7 @@ msgid "About"
 msgstr ""
 
 #: inc/front-page-setup.php:43
+#: inc/starter-content.php:212
 msgid "Services"
 msgstr ""
 
@@ -176,6 +182,769 @@ msgstr ""
 
 #: inc/scheme.php:97
 msgid "Switch to light mode"
+msgstr ""
+
+#: inc/starter-content.php:9
+msgid "Financial advisor"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "A plan for life after work"
+msgstr ""
+
+#: inc/starter-content.php:11
+msgid "Bring your pension statements and a rough idea of a good week in retirement. We’ll map the years between your last paycheck and your first withdrawal."
+msgstr ""
+
+#: inc/starter-content.php:12
+msgid "Plan a first meeting"
+msgstr ""
+
+#: inc/starter-content.php:13
+msgid "Two dates for one retirement"
+msgstr ""
+
+#: inc/starter-content.php:14
+msgid "A couple wanted to stop work three years apart. We put both dates on a single timeline, then compared how each choice changed their monthly budget."
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Retirement timeline"
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "See when each pension begins and identify the months you need to bridge."
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Household budget"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Separate essentials from travel and gifts to see what a typical year costs."
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Annual review"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Bring the plan back after a move, a new job or a change at home."
+msgstr ""
+
+#: inc/starter-content.php:24
+#: inc/starter-content.php:50
+#: inc/starter-content.php:104
+#: inc/starter-content.php:127
+#: inc/starter-content.php:200
+msgid "Two people comparing figures on a tablet"
+msgstr ""
+
+#: inc/starter-content.php:25
+#: inc/starter-content.php:49
+#: inc/starter-content.php:126
+#: inc/starter-content.php:202
+msgid "A pen pointing to a chart on a financial report"
+msgstr ""
+
+#: inc/starter-content.php:26
+#: inc/starter-content.php:79
+#: inc/starter-content.php:125
+msgid "Three people reviewing paperwork at a desk"
+msgstr ""
+
+#: inc/starter-content.php:27
+#: inc/starter-content.php:101
+#: inc/starter-content.php:124
+msgid "Two colleagues in suits studying figures beside a laptop"
+msgstr ""
+
+#: inc/starter-content.php:28
+#: inc/starter-content.php:102
+#: inc/starter-content.php:150
+#: inc/starter-content.php:179
+msgid "A woman holding a document in a meeting"
+msgstr ""
+
+#: inc/starter-content.php:29
+#: inc/starter-content.php:78
+msgid "Two colleagues making notes beside a laptop"
+msgstr ""
+
+#: inc/starter-content.php:34
+msgid "Accounting firm"
+msgstr ""
+
+#: inc/starter-content.php:35
+msgid "Close the books on Friday"
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "We reconcile the accounts, check payroll and send a plain-English summary every month. Built for owner-run shops with a small team."
+msgstr ""
+
+#: inc/starter-content.php:37
+msgid "Request a monthly fee"
+msgstr ""
+
+#: inc/starter-content.php:38
+msgid "Inside the month-end pack"
+msgstr ""
+
+#: inc/starter-content.php:39
+msgid "A bakery with two tills needed to see the cost of each location. Separate sales, staffing and ingredient reports now arrive together on the fifth working day."
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Bookkeeping"
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "From $280 a month for one bank account and up to 100 transactions."
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Payroll"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "From $95 per pay run for a team of up to ten."
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Year-end accounts"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Fixed fee after a review of your ledger and filing dates."
+msgstr ""
+
+#: inc/starter-content.php:51
+#: inc/starter-content.php:128
+#: inc/starter-content.php:154
+msgid "Two colleagues reviewing a laptop at a desk"
+msgstr ""
+
+#: inc/starter-content.php:52
+#: inc/starter-content.php:100
+#: inc/starter-content.php:129
+#: inc/starter-content.php:201
+msgid "Documents and laptops spread across a meeting table"
+msgstr ""
+
+#: inc/starter-content.php:53
+#: inc/starter-content.php:75
+msgid "A team reviewing a document around a desk"
+msgstr ""
+
+#: inc/starter-content.php:54
+#: inc/starter-content.php:74
+msgid "Two hands pointing to a chart on a planning board"
+msgstr ""
+
+#: inc/starter-content.php:59
+msgid "Management consulting"
+msgstr ""
+
+#: inc/starter-content.php:60
+msgid "Find the slowest step"
+msgstr ""
+
+#: inc/starter-content.php:61
+msgid "We spend a week alongside your operations team, follow a real order and test one change before asking anyone to reorganize."
+msgstr ""
+
+#: inc/starter-content.php:62
+msgid "Discuss a project"
+msgstr ""
+
+#: inc/starter-content.php:63
+msgid "One order, three approvals"
+msgstr ""
+
+#: inc/starter-content.php:64
+msgid "At a parts distributor, orders waited for a signature that purchasing had already supplied. A trial on one line let the team test a shorter route with a clear audit trail."
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Field study"
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Five working days on site and a map of handoffs, delays and rework."
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Pilot"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Run one revised process with a small team and compare lead times."
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Team handover"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Leave supervisors with a weekly review and a short training guide."
+msgstr ""
+
+#: inc/starter-content.php:76
+#: inc/starter-content.php:177
+#: inc/starter-content.php:203
+msgid "A group working together around a coffee table"
+msgstr ""
+
+#: inc/starter-content.php:77
+#: inc/starter-content.php:151
+#: inc/starter-content.php:204
+msgid "Two colleagues writing a plan together"
+msgstr ""
+
+#: inc/starter-content.php:84
+msgid "Law firm"
+msgstr ""
+
+#: inc/starter-content.php:85
+msgid "Counsel for the life of a business"
+msgstr ""
+
+#: inc/starter-content.php:86
+msgid "From your first partnership agreement to a sale, speak directly with the lawyer who will handle the work."
+msgstr ""
+
+#: inc/starter-content.php:87
+msgid "Request a conflict check"
+msgstr ""
+
+#: inc/starter-content.php:88
+msgid "Before the first call"
+msgstr ""
+
+#: inc/starter-content.php:89
+msgid "Send the names of the parties and a general description only. After checking for conflicts, we’ll arrange a private conversation and agree on the scope and fee in writing."
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Company formation"
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Agree on roles, ownership and what happens if a founder leaves."
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Commercial contracts"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Review supply terms and identify the clauses that need negotiation."
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Business transfers"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Organize records and responsibilities ahead of a change of ownership."
+msgstr ""
+
+#: inc/starter-content.php:99
+#: inc/starter-content.php:175
+msgid "Three colleagues standing in front of a city skyline"
+msgstr ""
+
+#: inc/starter-content.php:103
+#: inc/starter-content.php:153
+msgid "A woman with folded arms in front of her team"
+msgstr ""
+
+#: inc/starter-content.php:109
+msgid "Insurance agency"
+msgstr ""
+
+#: inc/starter-content.php:110
+msgid "Cover that follows your business"
+msgstr ""
+
+#: inc/starter-content.php:111
+msgid "Opening a second location or adding a van? Compare policies with a local broker who knows the questions to ask at renewal."
+msgstr ""
+
+#: inc/starter-content.php:112
+msgid "Ask for a cover review"
+msgstr ""
+
+#: inc/starter-content.php:113
+msgid "The second workshop"
+msgstr ""
+
+#: inc/starter-content.php:114
+msgid "A furniture maker moved stock between two addresses. We mapped where materials spent the night and listed the transit questions to put to each insurer."
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "Premises and stock"
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "List equipment, inventory and the time it would take to reopen."
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Commercial vehicles"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Compare options for owned vans and occasional drivers."
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Renewal review"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Check limits and exclusions against the changes you made this year."
+msgstr ""
+
+#: inc/starter-content.php:134
+msgid "Business coaching"
+msgstr ""
+
+#: inc/starter-content.php:135
+msgid "Make room to lead"
+msgstr ""
+
+#: inc/starter-content.php:136
+msgid "A private coaching practice for founders learning to delegate. Bring one live decision to each session and leave with a conversation to have that week."
+msgstr ""
+
+#: inc/starter-content.php:137
+msgid "Meet your coach"
+msgstr ""
+
+#: inc/starter-content.php:138
+msgid "The first Monday without a founder"
+msgstr ""
+
+#: inc/starter-content.php:139
+msgid "A studio owner wanted the team to run its own planning meeting. Together we drafted a one-page brief and agreed which decisions the team could make alone."
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "First conversation"
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "A 20-minute call to explore fit and agree on one goal."
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Founder sessions"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Six private sessions over twelve weeks, with short written reflections."
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Team workshop"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "A half day to agree on responsibilities and decision rights."
+msgstr ""
+
+#: inc/starter-content.php:149
+msgid "A woman in a white blouse looking toward the camera"
+msgstr ""
+
+#: inc/starter-content.php:152
+msgid "Colleagues reaching across a meeting table"
+msgstr ""
+
+#: inc/starter-content.php:159
+msgid "Recruitment agency"
+msgstr ""
+
+#: inc/starter-content.php:160
+msgid "Who will you hire next?"
+msgstr ""
+
+#: inc/starter-content.php:161
+msgid "We find engineers and operations leads for growing companies. A named recruiter stays with you from the first role brief to the new hire’s first week."
+msgstr ""
+
+#: inc/starter-content.php:162
+msgid "Send a role brief"
+msgstr ""
+
+#: inc/starter-content.php:163
+msgid "A search across two cities"
+msgstr ""
+
+#: inc/starter-content.php:164
+msgid "A product team was hiring its first engineering lead. We interviewed future colleagues before writing the brief, then built an interview plan around the work they actually needed done."
+msgstr ""
+
+#: inc/starter-content.php:169
+msgid "Permanent hires"
+msgstr ""
+
+#: inc/starter-content.php:169
+msgid "Agree on a salary range, interview stages and a shortlist date."
+msgstr ""
+
+#: inc/starter-content.php:170
+msgid "Interim roles"
+msgstr ""
+
+#: inc/starter-content.php:170
+msgid "Find a specialist to cover a project or a gap between hires."
+msgstr ""
+
+#: inc/starter-content.php:171
+msgid "Hiring workshops"
+msgstr ""
+
+#: inc/starter-content.php:171
+msgid "Build consistent interview questions and a scoring guide for the panel."
+msgstr ""
+
+#: inc/starter-content.php:174
+msgid "A team raising their hands in celebration"
+msgstr ""
+
+#: inc/starter-content.php:176
+#: inc/starter-content.php:199
+msgid "Business team standing together beside tall office windows"
+msgstr ""
+
+#: inc/starter-content.php:178
+msgid "A smiling group gathered around a laptop"
+msgstr ""
+
+#: inc/starter-content.php:184
+msgid "Corporate services"
+msgstr ""
+
+#: inc/starter-content.php:185
+msgid "One desk for every entity"
+msgstr ""
+
+#: inc/starter-content.php:186
+msgid "We coordinate company records, board meetings and filing calendars for groups operating across several offices."
+msgstr ""
+
+#: inc/starter-content.php:187
+msgid "Arrange a handover"
+msgstr ""
+
+#: inc/starter-content.php:188
+msgid "A single calendar for six offices"
+msgstr ""
+
+#: inc/starter-content.php:189
+msgid "Each office had kept its own renewal dates. The transition team checked each register, assigned an owner and issued a shared calendar with reminders for every director."
+msgstr ""
+
+#: inc/starter-content.php:194
+msgid "Entity records"
+msgstr ""
+
+#: inc/starter-content.php:194
+msgid "Maintain registers and organize resolutions in one document library."
+msgstr ""
+
+#: inc/starter-content.php:195
+msgid "Board support"
+msgstr ""
+
+#: inc/starter-content.php:195
+msgid "Circulate papers, draft minutes and follow up on agreed actions."
+msgstr ""
+
+#: inc/starter-content.php:196
+msgid "Filing calendars"
+msgstr ""
+
+#: inc/starter-content.php:196
+msgid "Track annual returns and flag approaching deadlines to local teams."
+msgstr ""
+
+#: inc/starter-content.php:213
+msgid "Our approach"
+msgstr ""
+
+#: inc/starter-content.php:214
+msgid "Enquiries"
+msgstr ""
+
+#: inc/starter-content.php:215
+msgid "Service"
+msgstr ""
+
+#: inc/starter-content.php:216
+msgid "Choose a service and tell us what you want to discuss. Please leave out confidential records, account numbers and case details."
+msgstr ""
+
+#: inc/starter-core.php:25
+#: inc/starter-core.php:26
+#: inc/starter-screen.php:22
+#: inc/starter-screen.php:116
+msgid "Starter Sites"
+msgstr ""
+
+#: inc/starter-core.php:233
+msgctxt "Title of the posts page created on activation"
+msgid "Blog"
+msgstr ""
+
+#: inc/starter-core.php:261
+#: inc/starter-core.php:272
+#: inc/starter-core.php:301
+msgid "The starter styles could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:441
+msgid "A template part could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:473
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-core.php:477
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-core.php:499
+msgid "A required starter plugin is not active."
+msgstr ""
+
+#: inc/starter-core.php:503
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-core.php:510
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-core.php:520
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-core.php:531
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-core.php:551
+#: inc/starter-core.php:582
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-core.php:586
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-core.php:638
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-core.php:653
+#: inc/starter-core.php:831
+#: inc/starter-core.php:839
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-core.php:677
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-core.php:723
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:780
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-core.php:785
+#: inc/starter-core.php:800
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-core.php:821
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-screen.php:34
+msgid "Explore starter sites and preview your design"
+msgstr ""
+
+#: inc/starter-screen.php:40
+msgid "You cannot change this site’s design."
+msgstr ""
+
+#: inc/starter-screen.php:60
+msgid "Choose a permitted logo."
+msgstr ""
+
+#: inc/starter-screen.php:68
+msgid "Confirm the design change before applying."
+msgstr ""
+
+#: inc/starter-screen.php:72
+msgid "Reload the starter and try again."
+msgstr ""
+
+#: inc/starter-screen.php:76
+msgid "Choose a starter to continue."
+msgstr ""
+
+#: inc/starter-screen.php:118
+msgid "Your previous design and homepage have been restored."
+msgstr ""
+
+#: inc/starter-screen.php:128
+msgid "Finish your website"
+msgstr ""
+
+#: inc/starter-screen.php:129
+msgid "Edit your copy and replace photos in each page. Review the navigation and test the main action before sharing."
+msgstr ""
+
+#: inc/starter-screen.php:135
+msgid "Edit design"
+msgstr ""
+
+#: inc/starter-screen.php:136
+msgid "View website"
+msgstr ""
+
+#: inc/starter-screen.php:147
+msgid "Undo restores your previous design and homepage. New pages and samples move to Trash or drafts."
+msgstr ""
+
+#: inc/starter-screen.php:148
+msgid "Undo last setup"
+msgstr ""
+
+#: inc/starter-screen.php:156
+msgid "Choose a starting point. Customize the text, photos and design in WordPress."
+msgstr ""
+
+#: inc/starter-screen.php:163
+msgid "Personalize and preview"
+msgstr ""
+
+#: inc/starter-screen.php:177
+msgid "All starter sites"
+msgstr ""
+
+#: inc/starter-screen.php:185
+msgid "Layout"
+msgstr ""
+
+#: inc/starter-screen.php:187
+msgid "Full website"
+msgstr ""
+
+#: inc/starter-screen.php:188
+msgid "One page"
+msgstr ""
+
+#: inc/starter-screen.php:191
+msgid "Site title"
+msgstr ""
+
+#: inc/starter-screen.php:193
+msgid "Choose logo"
+msgstr ""
+
+#: inc/starter-screen.php:194
+msgid "Headline"
+msgstr ""
+
+#: inc/starter-screen.php:195
+msgid "Introduction"
+msgstr ""
+
+#: inc/starter-screen.php:199
+msgid "Details"
+msgstr ""
+
+#: inc/starter-screen.php:202
+msgid "Design and main action"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Palette"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Typography"
+msgstr ""
+
+#: inc/starter-screen.php:210
+msgid "Button label"
+msgstr ""
+
+#: inc/starter-screen.php:211
+msgid "External action URL (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:214
+msgid "Preview page"
+msgstr ""
+
+#: inc/starter-screen.php:220
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/starter-screen.php:221
+msgid "Publish new pages and apply the site title, logo, front page, navigation, header, footer and global styles. Existing pages stay available. Only the latest setup can be undone."
+msgstr ""
+
+#: inc/starter-screen.php:222
+msgid "Apply starter"
+msgstr ""
+
+#: inc/starter-screen.php:224
+msgid "Starter preview"
+msgstr ""
+
+#: inc/starter-setup.php:19
+msgid "Preview only. Links and forms are disabled. Nothing has been saved."
+msgstr ""
+
+#: inc/starter-setup.php:53
+msgid "This starter has no supporting sections."
+msgstr ""
+
+#: inc/starter-setup.php:61
+msgid "Enter a complete web address or leave the action URL empty."
+msgstr ""
+
+#: inc/starter-setup.php:106
+msgid "Choose an image you can edit in the Media Library."
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Header"
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Footer"
+msgstr ""
+
+#: inc/starter-setup.php:195
+msgid "Could not save your starter settings."
+msgstr ""
+
+#: inc/starter-setup.php:238
+msgid "Service of interest"
 msgstr ""
 
 #. translators: 1: the update host, 2: the list of values sent, 3: filter name.

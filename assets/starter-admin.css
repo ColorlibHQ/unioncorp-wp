@@ -1,0 +1,25 @@
+.cl-setup .cl-grid, .cl-setup .cl-editor {
+	display: grid;
+	grid-template-columns: repeat(auto-fit,minmax(min(100%,290px),1fr));
+	gap: 20px;
+	max-width: 1250px;
+}
+.cl-setup .cl-box {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	padding: 20px;
+	min-width: 0;
+}
+.cl-setup .cl-box h2 { margin-top: 0; }
+.cl-setup article { display: flex; flex-direction: column; align-items: flex-start; }
+.cl-setup article img { width: 100%; aspect-ratio: 16/9; object-fit: cover; margin-bottom: 20px; }
+.cl-setup article a { margin-top: auto; }
+.cl-setup .cl-editor { grid-template-columns: 330px minmax(0,1fr); max-width: none; }
+.cl-setup summary { font-weight: 600; cursor: pointer; }
+.cl-setup label, .cl-setup details { display: block; margin: 14px 0; }
+.cl-setup .widefat { display: block; margin-top: 5px; }
+.cl-setup iframe { position: sticky; top: 50px; width: 100%; height: 83vh; background: white; }
+@media (max-width: 880px) {
+	.cl-setup .cl-editor { grid-template-columns: minmax(0,1fr); }
+	.cl-setup iframe { position: static; height: 65vh; }
+}

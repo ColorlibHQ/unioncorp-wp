@@ -121,7 +121,14 @@ function unioncorp_enquiry_field( $name, $field, $sent = array() ) {
 	}
 	$out .= '</label>';
 
-	if ( 'textarea' === $field['type'] ) {
+	if ( 'select' === $field['type'] ) {
+		$out .= '<select' . unioncorp_attributes( $attributes ) . '>';
+		$out .= '<option value="">' . esc_html__( 'General enquiry', 'unioncorp' ) . '</option>';
+		foreach ( $field['options'] as $option ) {
+			$out .= '<option value="' . esc_attr( $option ) . '">' . esc_html( $option ) . '</option>';
+		}
+		$out .= '</select>';
+	} elseif ( 'textarea' === $field['type'] ) {
 		$attributes['rows'] = 4;
 		$out               .= '<textarea' . unioncorp_attributes( $attributes ) . '>' . esc_textarea( $value ) . '</textarea>';
 	} else {
@@ -281,7 +288,12 @@ function unioncorp_handle_enquiry() {
 		$raw = isset( $_POST[ $name ] ) ? wp_unslash( $_POST[ $name ] ) : '';
 		$raw = is_string( $raw ) ? $raw : '';
 
-		if ( 'textarea' === $field['type'] ) {
+		if ( 'select' === $field['type'] ) {
+			$value = sanitize_text_field( $raw );
+			if ( '' !== $value && ! in_array( $value, $field['options'], true ) ) {
+				unioncorp_enquiry_redirect( $redirect, 'invalid' );
+			}
+		} elseif ( 'textarea' === $field['type'] ) {
 			$value = sanitize_textarea_field( $raw );
 		} elseif ( 'email' === $field['type'] ) {
 			$value = sanitize_email( $raw );
