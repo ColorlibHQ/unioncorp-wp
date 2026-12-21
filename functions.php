@@ -13,7 +13,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'UNIONCORP_VERSION', '1.2.0' );
+define( 'UNIONCORP_VERSION', '1.2.1' );
 
 /**
  * Theme supports.
@@ -172,3 +172,5 @@ require get_parent_theme_file_path( 'inc/starter-screen.php' );
 add_filter( 'render_block_core/shortcode', static function ( $html ) {
 	return false !== strpos( $html, '[unioncorp_enquiry_form' ) ? do_shortcode( $html ) : $html;
 } );
+
+require get_parent_theme_file_path( 'inc/showcase.php' );
